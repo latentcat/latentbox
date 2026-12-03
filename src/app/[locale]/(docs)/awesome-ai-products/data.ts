@@ -322,6 +322,7 @@ export const data: dataType = [
       { id: "wan-zhi", name: "万知", url: "https://wanzhi.com/" },
       { id: "canva", name: "Canva", url: "https://www.canva.com/" },
       { id: "gezhe-ppt", name: "歌者 PPT", url: "https://gezhe.com/", iconType: 'png' },
+      { id: "paletoo", name: "Paletoo", url: "https://paletoo.com/" },
     ],
   },
   {
