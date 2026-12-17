@@ -192,6 +192,7 @@ export const data: dataType = [
       },
       { id: "du-jia", name: "度加", url: "https://aigc.baidu.com/" },
       { id: 'viggle', name: 'Viggle', url: 'https://viggle.ai/', iconType: 'ico' },
+      { id: "marly", name: "Marly Studio", url: "https://marly.studio/", iconType: "svg" },
     ],
   },
   {
